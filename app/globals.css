@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *, .dark-theme, .dark-theme *));
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+.dot-grid {
+  background-image: radial-gradient(rgba(142, 240, 29, 0.55) 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+}
